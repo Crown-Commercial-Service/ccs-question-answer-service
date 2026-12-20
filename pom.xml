@@ -55,7 +55,7 @@
         <spring-cloud-aws.version>4.2.2</spring-cloud-aws.version>
         <spring-security-test.version>7.2.0</spring-security-test.version>
         <h2.version>2.5.252</h2.version>
-        <legacy-jackson.version>2.23.0</legacy-jackson.version>
+        <legacy-jackson.version>2.23.1</legacy-jackson.version>
         <bouncycastle.version>1.87</bouncycastle.version>
         <cloud.version>5.1.0</cloud.version>
     </properties>
