@@ -38,7 +38,7 @@
         <guava.version>33.8.0-jre</guava.version>
         <mime.version>4.5.14</mime.version>
         <tika.version>4.2.0</tika.version>
-        <json.version>20260814</json.version>
+        <json.version>20261213</json.version>
         <openapi-generator.version>7.28.0</openapi-generator.version>
         <hibernate-types.version>3.16.0</hibernate-types.version>
         <modelmapper.version>3.2.8</modelmapper.version>
