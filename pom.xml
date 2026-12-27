@@ -57,7 +57,7 @@
         <h2.version>2.5.252</h2.version>
         <legacy-jackson.version>2.23.0</legacy-jackson.version>
         <bouncycastle.version>1.87</bouncycastle.version>
-        <cloud.version>5.1.0</cloud.version>
+        <cloud.version>5.1.1</cloud.version>
     </properties>
 
     <dependencyManagement>
